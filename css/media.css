@@ -1,0 +1,101 @@
+@media screen and (min-width: 23.438rem) {
+    .share-icon{
+        gap: 1rem;
+    }
+    .share_social-list{
+        gap: 2rem;
+    }  
+}
+
+@media screen and (min-width: 26.563rem) {
+    .article-component{
+        width: 21.875rem;
+    }
+}
+
+@media screen and (min-width: 48rem) {
+    .article-component{
+        width: 46.875rem;
+        flex-direction: row;
+    }
+    .drawers-img{
+        height: 100%;
+        width: 18.75rem;
+        object-fit: cover;
+        border-radius: 0.625rem 0 0 0.625rem;
+    }
+    .title{
+        font-size: 1.125rem;
+    }
+    .article-content{
+        width: 28.125rem;
+        padding: 3rem 2.5rem 1rem 2.5rem;
+    }
+    .avatar-michelle{
+        height: 2.813rem;
+        width: 2.813rem;
+    }
+    .name{
+        font-size: 0.875rem;
+    }
+    .date_of-birth{
+        font-size: 0.813rem;
+    }
+    .share_toggle-btn{
+        height: 2.5rem;
+        width: 2.5rem;
+        cursor: pointer;
+    }
+    .share_toggle-btn:hover{
+        background-color: var(--desaturated-dark-blue);
+    }
+    .share_toggle-btn:hover .share_toggle-image{
+        fill: var(--light-grayish-blue);
+    }
+    .share_social-list{
+        left: 18.75rem;
+        width: 28.125rem;
+        border-bottom-left-radius: 0;
+        padding-inline-start: 2.5rem;
+    }
+    .share-icon img{
+        cursor: pointer;
+    }
+}
+
+@media screen and (min-width: 64rem) {
+    .article-component{
+        position: initial;
+    }
+    .article-content{
+        padding-block-end: 2rem;
+        position: relative;
+    }
+    .share_social-list{
+        width: 16.25rem;
+        bottom: 6rem;
+        padding: 1.2rem 1.8rem;
+        border-radius: 1rem;
+        justify-content: space-between;
+        left: 16.25rem;
+    }
+    .share-text{
+        font-size: 0.875rem;
+    }
+    .triangle{
+        position: absolute;
+        border-top: 0.938rem solid var(--very-dark-grayish-blue);
+        border-left: 0.625rem solid transparent;
+        border-right: 0.625rem solid transparent;
+        top: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .attribution{
+        display: inline-block;
+    }
+    .attribution a:hover{
+        color: #130f40;
+    }
+
+}
